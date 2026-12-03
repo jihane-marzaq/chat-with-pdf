@@ -1,12 +1,6 @@
-# Environnement Python
 .venv/
+chroma_db/
+data/pdfs/
+.env
 __pycache__/
 *.pyc
-
-
-
-# Environnement
-.env
-
-# Jupyter
-.ipynb_checkpoints/
